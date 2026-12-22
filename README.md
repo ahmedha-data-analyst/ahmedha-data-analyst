@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Ahmed Abdalla, Engineering Doctorate researcher at the University of Plymouth and HydroStar" width="100%">
+  <img src="banner.svg" alt="Ahmed Abdalla, Engineering Doctorate researcher at the University of Plymouth and HydroStar" width="100%">
 </p>
 
 <p align="center">
